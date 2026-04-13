@@ -1,0 +1,50 @@
+hello|xin chào|Lời chào thân thiện khi gặp gỡ ai đó
+goodbye|tạm biệt|Lời chia tay lịch sự
+thank you|cảm ơn|Bày tỏ lòng biết ơn
+please|xin vui lòng|Lời yêu cầu lịch sự
+yes|có|Xác nhận đồng ý
+no|không|Phủ định
+water|nước|Chất lỏng thiết yếu cho sự sống
+food|thức ăn|Những gì con người ăn để duy trì năng lượng
+house|nhà|Nơi ở của con người
+car|xe hơi|Phương tiện giao thông bốn bánh
+book|sách|Tài liệu để đọc và học hỏi
+phone|điện thoại|Thiết bị liên lạc di động
+computer|máy tính|Thiết bị xử lý thông tin điện tử
+love|tình yêu|Cảm xúc gắn bó sâu sắc
+friend|người bạn|Người thân thiết, tin cậy
+family|gia đình|Nhóm người có quan hệ huyết thống
+time|thời gian|Khái niệm đo lường sự kiện
+day|ngày|Khoảng thời gian 24 giờ
+night|đêm|Thời gian tối trong ngày
+morning|buổi sáng|Phần đầu của ngày
+apple|quả táo|Trái cây màu đỏ/xanh, giàu vitamin
+banana|quả chuối|Trái cây dài, màu vàng, giàu kali
+orange|quả cam|Trái cây có múi, giàu vitamin C
+dog|con chó|Động vật nuôi phổ biến, trung thành
+cat|con mèo|Động vật nuôi, thích nghi cao
+sun|mặt trời|Ngôi sao trung tâm hệ mặt trời
+moon|mặt trăng|Vệ tinh tự nhiên của Trái Đất
+star|ngôi sao|Thiên thể phát sáng trên bầu trời
+happy|vui vẻ|Cảm xúc tích cực, hạnh phúc
+sad|buồn|Cảm xúc tiêu cực, thất vọng
+big|lớn|Kích thước to lớn
+small|nhỏ|Kích thước bé
+fast|nhanh|Tốc độ cao
+slow|chậm|Tốc độ thấp
+hot|nóng|Nhiệt độ cao
+cold|lạnh|Nhiệt độ thấp
+good|tốt|Chất lượng cao
+bad|xấu|Chất lượng kém
+run|chạy|Di chuyển nhanh bằng chân
+walk|đi bộ|Di chuyển chậm bằng chân
+eat|ăn|Tiêu thụ thức ăn
+drink|uống|Tiêu thụ chất lỏng
+sleep|ngủ|Nghỉ ngơi bằng cách nhắm mắt
+work|làm việc|Hoạt động lao động
+play|chơi|Hoạt động giải trí
+read|đọc|Hiểu nội dung văn bản
+write|viết|Tạo ra nội dung chữ
+speak|nói|Phát ra âm thanh bằng miệng
+listen|nghe|Tiếp nhận âm thanh
+learn|học|Tiếp thu kiến thức mới
